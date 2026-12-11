@@ -1,27 +1,26 @@
 # CineFalls
 
-![stack: JavaScript](https://img.shields.io/badge/stack-JavaScript-F7DF1E) ![stack: CSS](https://img.shields.io/badge/stack-CSS-1572B6) ![stack: HTML](https://img.shields.io/badge/stack-HTML-E34F26) ![license: MIT](https://img.shields.io/badge/license-MIT-2ea44f)
+A responsive movie discovery and ticket-booking interface built around a cinematic React experience.
 
-Theater Ticket Management Application for Cine-falls (Name altered for privacy). Initial working setup
+## Stack
 
-## Overview
+- React 18
+- React Router
+- Tailwind CSS
+- Google OAuth client integration
 
-This repository contains the source code and supporting files for **CineFalls**.
+## Infrastructure
 
-## Getting started
+- Current public deployment: [https://cinefalls.pages.dev/](https://cinefalls.pages.dev/)
+- Static frontend build served through Cloudflare Pages
+- A historical Netlify build configuration remains in `netlify.toml`
+- OAuth client identifiers and provider secrets must be configured in the hosting platform
+
+## Local development
 
 ```bash
-git clone https://github.com/Thousifibrahim/CineFalls.git
-cd CineFalls
+npm install
+npm start
 ```
 
-Check the repository files for the project-specific entry point and setup requirements. Do not commit credentials, API keys, or private configuration files.
-
-## Project links
-
-- [Source code](https://github.com/Thousifibrahim/CineFalls)
-- [Issues and discussions](https://github.com/Thousifibrahim/CineFalls/issues)
-
-## License
-
-See the repository's `LICENSE` file, when present.
+Use `npm run build` to create the production bundle.
